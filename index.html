@@ -23,17 +23,17 @@
 html{-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:Heebo,system-ui,sans-serif;font-size:var(--tx);line-height:1.65}
 .hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;overflow:hidden}
-.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:clamp(96px,20vh,170px);background:var(--ink);z-index:0}
+.hero::after{content:'';position:absolute;left:0;right:0;bottom:0;height:170px;background:var(--ink);z-index:0}
 .txt{position:relative;z-index:2;padding:24px 24px 0;max-width:1120px}
 .nm{font-family:'Suez One',serif;font-size:22px;line-height:1}
 h1{font-family:'Suez One',serif;font-weight:400;font-size:var(--h1);line-height:1.02;letter-spacing:-.015em;margin-top:40px}
 h1 .g{display:block;font-size:.68em;line-height:1.1;color:var(--gray);margin-top:8px}
 .u{white-space:nowrap;background:var(--u) no-repeat 0 100%/100% .22em;padding-bottom:.06em}
-.lead{color:#3a3633;margin:16px 0 24px;max-width:34ch;text-wrap:balance}
+.lead{color:#3a3633;margin:16px 0 24px;max-width:34ch}
 .btn{display:flex;align-items:center;justify-content:center;height:60px;border-radius:10px;background:var(--or);color:var(--ink);font-weight:700;font-size:18px;text-decoration:none;box-shadow:0 6px 18px rgba(20,20,20,.18);transition:transform .15s}
 .btn:active{transform:translateY(1px)}
 .btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.fw{position:relative;z-index:1;flex:1;min-height:240px;margin-top:40px}
+.fw{position:relative;z-index:1;flex:1;min-height:280px}
 .fw img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:100%;max-height:420px;width:auto}
 @media (min-width:900px){
  .hero{--band:clamp(140px,20vh,220px);display:grid;grid-template-columns:minmax(0,560px) minmax(0,560px);justify-content:center;column-gap:64px;padding:0 64px;height:100vh;min-height:640px}
@@ -42,7 +42,7 @@ h1 .g{display:block;font-size:.68em;line-height:1.1;color:var(--gray);margin-top
  h1{font-size:clamp(52px,8.2vh,76px);margin-top:40px}
  .lead{max-width:none}
  .btn{max-width:360px}
- .fw{align-self:stretch;min-height:0;margin-top:0}
+ .fw{align-self:stretch;min-height:0}
  .fw img{height:68%;max-height:600px;max-width:none}
 }
 @media (prefers-reduced-motion:reduce){.btn{transition:none}}
